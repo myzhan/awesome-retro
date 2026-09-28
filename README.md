@@ -151,6 +151,7 @@
 #### PlayStation 5
 
 - [KytyPS5](https://github.com/KytyPS5/KytyPS5) — PS5 模拟器（支持 Windows / Linux / macOS）。
+- [AnyPS5](https://github.com/boykopovar/AnyPS5) — 将 PS5 可执行文件转译为原生 PC 可执行文件。
 
 #### PS Vita
 
