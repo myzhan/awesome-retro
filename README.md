@@ -660,6 +660,8 @@ ROM 管理、补丁、成就与联机等实用工具。
 - [OnionOS](https://github.com/OnionUI/Onion) — Miyoo Mini 掌机的开源定制固件。
 - [spruceOS](https://github.com/spruceUI/spruceOS) — Miyoo A30 等掌机的开源定制固件。
 - [MinUI](https://github.com/shauninman/MinUI) — 极简主义的掌机启动器/系统。
+- [Ark-4](https://github.com/psp-archive/ark-4) — PSP / PS Vita 开源自定义固件，在存储卡上运行自制软件，无需修改主机。
+- [ARK-5](https://github.com/PSP-Arkfive/ARK-5) — PSP / PS Vita 下一代自定义固件，ARK-4 的后继版本。
 - [NextUI](https://github.com/LoveRetro/NextUI) — MinUI 的社区增强分支。
 - [REG-Linux](https://github.com/REG-Linux/REG-Linux) — 基于 Batocera 的复古游戏发行版分支。
 
