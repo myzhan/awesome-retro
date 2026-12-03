@@ -74,3 +74,9 @@
 
 - **定期体检**：跑 `scripts/check-links.sh`，据结果修正或移除失效条目（历史上 Ryujinx 仓库被删后即因此移除）。
 - **保持索引与 skill 同步**：新增/调整一级分类时，记得同步更新 `README.md` 目录、`AGENTS.md` 分类结构、以及 `add-retro-project` skill 的分类决策指引。
+
+## 每晚链接检查
+
+GitHub Actions 在默认分支于北京时间每天 23:00 检查 README 中的项目记录，也可通过 Actions 页面手动运行。作业跟随重定向，对首次返回 404 的地址间隔至少 5 秒再请求一次。两次均为 404 的记录汇总到同仓库的一个待审 PR，超时、限流和其他错误的记录保留。后续运行会刷新待审 PR，确认的 404 清空后会关闭 PR。`automation/prune-404` 是作业专用分支。
+
+作业使用 GitHub 自动提供的 `GITHUB_TOKEN`。要允许它创建 PR，在仓库 **Settings → Actions → General → Workflow permissions** 中启用 **Allow GitHub Actions to create and approve pull requests**。
