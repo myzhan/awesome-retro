@@ -85,7 +85,6 @@
 #### 任天堂 64 Nintendo 64
 
 - [mupen64plus](https://github.com/mupen64plus/mupen64plus-core) — N64 模拟器。
-- [simple64](https://github.com/simple64/simple64) — N64 模拟器。
 - [Project64](https://github.com/project64/project64) — N64 模拟器。
 
 #### Game Boy / GBC / GBA
@@ -168,7 +167,6 @@
 #### Sega Saturn
 
 - [Kronos](https://github.com/FCare/Kronos) — Sega Saturn 模拟器（Yabause 分支）。
-- [Yaba Sanshiro](https://github.com/devmiyax/yabause) — Sega Saturn 模拟器（Yabause 分支，仍在维护）。
 - [Yabause](https://github.com/Yabause/yabause) — Sega Saturn 模拟器（原始项目）。
 
 #### Dreamcast
@@ -471,7 +469,6 @@
 ### 动作 / 平台 Action & Platformer
 
 - [OpenLara](https://github.com/XProger/OpenLara) — 古墓丽影（Tomb Raider）经典引擎重实现。
-- [Metaforce](https://github.com/AxioDL/metaforce) — 银河战士 Prime（Metroid Prime）引擎的原生重实现。
 - [Shipwright](https://github.com/HarbourMasters/Shipwright) — 塞尔达传说：时之笛（Ocarina of Time）PC 移植。
 - [2 Ship 2 Harkinian](https://github.com/HarbourMasters/2ship2harkinian) — 塞尔达传说：姆吉拉的假面 PC 移植。
 - [Dusklight](https://github.com/TwilitRealm/dusklight) — 塞尔达传说：黄昏公主逆向重实现（PC / 移动端）。
@@ -545,7 +542,6 @@
 - [s1disasm](https://github.com/sonicretro/s1disasm) — 索尼克 1（Sonic the Hedgehog）反汇编工程。
 - [s2disasm](https://github.com/sonicretro/s2disasm) — 索尼克 2（Sonic the Hedgehog 2）反汇编工程。
 - [Perfect Dark](https://github.com/n64decomp/perfect_dark) — 完美黑暗反编译工程。
-- [Metroid Prime (prime)](https://github.com/PrimeDecomp/prime) — 银河战士 Prime 反编译工程。
 - [Super Metroid (sm)](https://github.com/snesrev/sm) — 超级银河战士逆向重实现（C 语言）。
 
 ## 幻想主机 Fantasy Consoles
@@ -751,7 +747,6 @@ ROM 管理、补丁、成就与联机等实用工具。
 - [open-ed](https://github.com/krikzz/open-ed) — 开源 Genesis/MegaDrive 烧录卡（Everdrive 作者出品）。
 - [picoCart_NES](https://github.com/nikita600/picoCart_NES) — 用 RP2040 模拟 NES 卡带。
 - [PicoMemcard](https://github.com/dangiu/PicoMemcard) — 用 RP2040 模拟 PlayStation 记忆卡（USB 传输存档）。
-- [OpenMC](https://github.com/johnbaumann/OpenMC) — 用 ESP32 模拟 PSX 记忆卡（Wi-Fi 上传存档）。
 - [PicoBoot](https://github.com/webhdx/PicoBoot) — 基于 RP2040 的 GameCube IPL 替换 modchip。
 - [PicoBoot-BT](https://github.com/HandHeldLegend/PicoBoot-BT) — PicoBoot 蓝牙增强版（GameCube IPL modchip + 蓝牙手柄）。
 - [PicoLoader](https://github.com/makeo/PicoLoader) — 基于 RP2040 的 GameCube ODE 风格 modchip。
